@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yiyi Lu (Andy) · Duke Kunshan &amp; Duke University</title>
+  <meta name="description" content="Yiyi Lu studies AI agents and builds ML systems for federated training and multimodal inference at Duke Kunshan University and Duke University. Papers, projects and code.">
+  <link rel="canonical" href="https://andylu666.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andylu666.github.io/">
+  <meta property="og:title" content="Yiyi Lu · AI Agents &amp; ML Systems">
+  <meta property="og:description" content="Yiyi Lu studies AI agents and builds ML systems for federated training and multimodal inference at Duke Kunshan University and Duke University. Papers, projects and code.">
+  <meta property="og:image" content="https://andylu666.github.io/assets/share-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yiyi Lu with a blue ink sketch of Duke Kunshan and Duke University.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* The light theme also works without storage. */ }
+  </script>
+  <link rel="icon" href="assets/plane.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="about">
+  <a class="skip" href="#intro">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="expand" viewBox="0 0 24 24">
+      <path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4M4 4l6 6m4 4 6 6m0-16-6 6m-4 4-6 6"/>
+    </symbol>
+    <symbol id="email" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+      <path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .65a11.62 11.62 0 0 0-3.67 22.64c.58.1.79-.26.79-.56v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.41-1.26.74-1.55-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.31 1.2-3.12-.12-.3-.51-1.48.11-3.08 0 0 .98-.31 3.2 1.2a11.07 11.07 0 0 1 5.82 0c2.22-1.51 3.19-1.2 3.19-1.2.63 1.6.24 2.78.12 3.08.74.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.62 11.62 0 0 0 12 .65Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path stroke="none" fill="currentColor" fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5ZM5 9h3v10H5zm1.5-4.85a1.78 1.78 0 1 0 0 3.56 1.78 1.78 0 0 0 0-3.56ZM10 9v10h3.1v-5c0-1.32.31-2.55 1.87-2.55 1.58 0 1.6 1.47 1.6 2.64V19h3.11v-5.57c0-2.74-.62-4.67-3.68-4.67-1.48 0-2.5.8-2.97 1.61h-.05V9Z"/>
+    </symbol>
+    <symbol id="scholar" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M0 9 12 2l12 7-12 7zM5 13.6l7 4.1 7-4.1V18q-7 5.5-14 0z"/>
+      <path d="M22 10v7"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24">
+      <path d="M21 14.2A9.5 9.5 0 0 1 9.9 3 9.25 9.25 0 1 0 21 14.2Z"/>
+      <path d="M17 3v5m-2.5-2.5h5" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20m0-16-1.6 1.6M5.6 18.4 4 20"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="m5 19 14-14M6.5 5H19v12.5"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24">
+      <path d="M14 2H5v20h14V7Zm0 0v6h5M9 12h6m-6 4h5"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 32 32">
+      <path d="M16 1C14 13 12 14 2 16c10 1 12 4 13 15 2-12 5-14 15-15C19 14 18 12 16 1Z" fill="var(--yellow)"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="#about" aria-label="Yiyi Lu, home" class="signature">
+        <svg viewBox="0 0 157 62" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" aria-hidden="true">
+          <path d="M4 22C5 13 14 4 15 10c.7 5-9 25-1 22C22 29 38 2 35 10 30 25 11 59 8 54 4 49 33 27 43 22 34 43 51 29 55 21c-9 21 3 13 13-1-6 12-20 40-25 35-4-6 21-24 34-33-7 12-2 14 8 6M46 14l2-3m33 3 2-3M91 35c10-7 37-36 27-31-8 4-24 41-20 36 12-10 23-17 33-21-17 22 1 12 10 0-6 12-1 12 9 4"/>
+          <path d="M63 48c23-7 63-12 84-12" stroke-width="2.2"/>
+        </svg>
+      </a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <div class="actions">
+        <a class="life-link" href="life.html">Life <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+        <button id="theme" aria-label="Switch to dark theme" hidden>
+          <svg class="ico" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <button id="menu" aria-controls="navigation" aria-label="Open menu" aria-expanded="false" hidden>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 7.5h19m-19 9h19"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="intro" aria-label="About Yiyi">
+      <img class="campus" src="assets/campuses.webp" width="2172" height="724" alt="A panoramic ink sketch joining the lake at Duke Kunshan with Duke Chapel in Durham.">
+      <div class="wrap intro">
+        <div class="bio">
+          <h1>Hi, I’m <span>Yiyi Lu<svg class="underline" viewBox="0 0 250 24" aria-hidden="true">
+            <path d="M4 18Q94-5 245 8Q118 3 28 21Q91 5 213 13"/>
+          </svg></span><svg class="rays" viewBox="0 0 48 45" aria-hidden="true">
+            <path d="M6 25 13 5m6 25L37 14M26 40l18-3"/>
+          </svg></h1>
+          <p>I’m a Data Science undergraduate at <a href="https://www.dukekunshan.edu.cn/">Duke Kunshan University</a> and <a href="https://duke.edu/">Duke University</a>. At <a href="https://cei.pratt.duke.edu/">Duke’s CEI Lab</a>, I work under the guidance of Professors <a href="https://ece.duke.edu/people/yiran-chen/">Yiran Chen</a> and <a href="https://ece.duke.edu/people/hai-helen-li/">Hai Li</a>.</p>
+          <p>I study how <strong>AI agents</strong> decide what to remember and when to use tools. My work on <strong>ML systems</strong> spans federated training on edge devices, video model serving, and parallel inference on GPUs.</p>
+          <div class="contacts" aria-label="Contact and profiles">
+            <a href="mailto:czluyiyi@gmail.com" title="czluyiyi@gmail.com"><svg class="ico" aria-hidden="true"><use href="#email"/></svg>Email</a>
+            <a href="https://scholar.google.com/citations?user=dl0FvOsAAAAJ&amp;hl=en"><svg class="ico" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a>
+            <a href="https://github.com/AndyLu666"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/andy-lu-datascience/"><svg class="ico" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <div class="print">
+            <img fetchpriority="high" src="assets/portrait.jpg" width="600" height="600" alt="Portrait of Yiyi Lu">
+          </div>
+          <figcaption>You can call me Andy! <svg viewBox="0 0 29 28" aria-hidden="true"><path d="M9 4 8 10m10-7-1 6M3 13C4 26 21 27 26 11"/></svg></figcaption>
+          <svg class="sparkles" viewBox="0 0 56 55" aria-hidden="true"><use href="#star" width="36" height="36" x="1" y="3"/><use href="#star" x="31" y="32" width="19" height="19"/></svg>
+        </figure>
+        <div class="flight">
+          <svg viewBox="0 0 205 100" aria-hidden="true"><path d="M1 91C47 105 136 63 109 37 85 13 49 102 126 69 153 58 162 36 183 26"/></svg>
+          <button id="plane" aria-expanded="false" aria-controls="route" aria-label="Campus locations" title="Two campuses, one flight" hidden>
+            <img src="assets/plane.svg" alt="">
+          </button>
+        </div>
+      </div>
+      <div id="route" class="hand" hidden>
+        Kunshan
+        <svg viewBox="0 0 184 40" aria-hidden="true">
+          <path d="M3 32Q88 -22 178 31m-9-12 10 12-15 3" fill="none" pathLength="100"/>
+        </svg>
+        Durham
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="research">
+        <h2>
+          <svg class="sketch" viewBox="0 0 48 46" aria-hidden="true">
+            <circle cx="21" cy="19" r="15" fill="var(--soft)"/>
+            <circle cx="21" cy="19" r="11" fill="var(--paper)"/>
+            <path fill="var(--yellow)" d="m29 32 5-4 10 11q1 4-5 5Z"/>
+            <path d="m13 21 5-5 5 6 5-7m-11-6q-5 1-7 8"/>
+          </svg>Research Interests
+        </h2>
+        <div class="directions">
+          <div>
+            <div class="drawing notebook" aria-hidden="true"></div>
+            <h3>AI agents</h3>
+            <p class="question">What should an agent remember from its mistakes?</p>
+            <p>I study how agents revise what they learn, retrieve evidence from long histories and decide when to trust a tool.</p>
+            <div class="related">
+              <a href="#paper-icme">ICME</a>
+              <a href="#paper-scale">Memory at Scale</a>
+              <a href="#paper-aced">ACED</a>
+            </div>
+          </div>
+          <div>
+            <div class="drawing chip" aria-hidden="true"></div>
+            <h3>ML systems</h3>
+            <p class="question">How much work can a model do with limited memory and compute?</p>
+            <p>I build systems for on-device and federated training, and explore how to reuse computation in video models and robot policies.</p>
+            <div class="related">
+              <a href="#paper-mobile">MobileFineTuner</a>
+              <a href="#paper-edge">EdgeFlowerTune</a>
+            </div>
+          </div>
+        </div>
+        <div class="collaborate">
+          <svg class="ico" aria-hidden="true"><use href="#email"/></svg>
+          <p><strong>I welcome collaborations.</strong> If you’re working on agent memory or efficient ML systems, <a href="mailto:czluyiyi@gmail.com">I’d love to hear from you</a>.</p>
+        </div>
+      </section>
+
+      <section id="news">
+        <div class="section-head">
+          <h2>
+            <svg class="sketch" viewBox="0 0 49 46" aria-hidden="true">
+              <g transform="rotate(-16 23 25)">
+                <path fill="var(--yellow)" d="M6 17Q0 24 6 30l10 .5.5-14Z"/>
+                <path d="M9 31 11 41q4 1 7-2L15 30" fill="var(--soft)"/>
+                <path d="M16 17q10-2 19-10c-3 9-3 21 0 31q-8-7-19-8Z" fill="var(--soft)"/>
+                <ellipse cx="35" cy="22.5" rx="4.2" ry="15.5"/>
+                <path d="M8 18v11m3-12v13m31-16 3-3m-2 10h4m-5 6 3 3"/>
+              </g>
+            </svg>News
+          </h2>
+          <button id="news-toggle" aria-expanded="false" aria-controls="updates" hidden><span>View all news</span><svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+        </div>
+        <ol class="news-list" id="updates">
+          <li>
+            <time datetime="2026-12">Dec 2026</time>
+            <span>Our paper on <a href="https://openreview.net/forum?id=6co6OsqoT3">how language agents revise their memories</a> was accepted to <strong>ICLR 2027</strong>!</span>
+          </li>
+          <li>
+            <time datetime="2026-11">Nov 2026</time>
+            <span><strong>SenSys 2027</strong> accepted <a href="https://arxiv.org/abs/2512.08211">MobileFineTuner</a>, our framework for fine-tuning LLMs on Android phones.</span>
+            <a class="resource" href="https://github.com/Edge-Intelligence-Lab/MobileFineTuner" aria-label="MobileFineTuner code"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+          </li>
+          <li>
+            <time datetime="2026-10">Oct 2026</time>
+            <span><a href="https://aclanthology.org/2026.emnlp-industry.136/">Mem-LM</a>, which learns to select and order memories, appeared in the <strong>EMNLP 2026</strong> Industry Track.</span>
+          </li>
+          <li>
+            <time datetime="2026-10">Oct 2026</time>
+            <span>We shared <a href="https://arxiv.org/abs/2610.16635">ACED</a>, a preprint on when to trust code over a language model’s answer to a math problem.</span>
+          </li>
+          <li>
+            <time datetime="2026-09">Sep 2026</time>
+            <span>Our study of <a href="https://arxiv.org/abs/2605.07313">agent memory at scale</a> was accepted to <strong>NeurIPS 2026</strong>.</span>
+            <a class="resource" href="https://github.com/AndyLu666/memory-at-scale" aria-label="Agent memory at scale code"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+          </li>
+          <li class="older">
+            <time datetime="2026-08">Aug 2026</time>
+            <span><strong>JCDL 2026</strong> accepted <a href="https://doi.org/10.1145/3805696.3846021">Visible but Not Yet Curatable</a>, our study of what makes open LLMs hard to archive.</span>
+            <a class="resource" href="https://github.com/AndyLu666/VNYC-Open_Source_LLM_Study" aria-label="Visible but Not Yet Curatable code"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+          </li>
+          <li class="older">
+            <time datetime="2026-07">Jul 2026</time>
+            <span><strong>ACM TODAES</strong> accepted <a href="https://doi.org/10.1145/3842675">AutoEDA</a>, our work on using language agents to automate chip design.</span>
+            <a class="resource" href="https://llm4chip.org/" aria-label="AutoEDA project"><svg class="ico" aria-hidden="true"><use href="#external"/></svg>Project</a>
+          </li>
+          <li class="older">
+            <time datetime="2026-05">May 2026</time>
+            <span>Our <a href="https://arxiv.org/abs/2605.08636">EdgeFlowerTune</a> preprint benchmarks federated LLM fine-tuning on phones and edge GPUs.</span>
+            <a class="resource" href="https://github.com/AndyLu666/EdgeFlowerTune" aria-label="EdgeFlowerTune code"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+          </li>
+          <li class="older">
+            <time datetime="2026-05">May 2026</time>
+            <span>I made the <strong>Dean’s List with Distinction</strong> at DKU for the third semester in a row.</span>
+          </li>
+          <li class="older">
+            <time datetime="2025-09">Sep 2025</time>
+            <span><a href="https://doi.org/10.1145/3737895.3768303">IoT-MCP</a>, our framework for connecting LLMs to sensors, was accepted to <strong>ACM WiNTECH 2025</strong>.</span>
+            <a class="resource" href="https://github.com/Duke-CEI-Center/IoT-MCP-Servers" aria-label="IoT-MCP code"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+          </li>
+          <li class="older">
+            <time datetime="2025-07">Jul 2025</time>
+            <span>I joined <a href="https://cei.pratt.duke.edu/">Duke CEI</a> as an undergraduate research assistant.</span>
+          </li>
+          <li class="older">
+            <time datetime="2025-07">Jul 2025</time>
+            <span>I received support from the <strong class="award-name">GenScript&nbsp;Corporation Scholarship&nbsp;Fund</strong>.</span>
+          </li>
+          <li class="older">
+            <time datetime="2025-05">May 2025</time>
+            <span>For mentoring first-year students, I received DKU’s <strong>Outstanding Peer Mentor Award</strong>.</span>
+          </li>
+          <li class="older">
+            <time datetime="2025-04">Apr 2025</time>
+            <span>Our work on <a href="https://doi.org/10.1049/icp.2025.1018">multimodal pulmonary embolism detection</a> appeared in the <strong>CONF-SPML 2025</strong> proceedings.</span>
+          </li>
+          <li class="older">
+            <time datetime="2024-12">Dec 2024</time>
+            <span>I joined the <a href="#experience">Institute of Automation, Chinese Academy of Sciences</a> in Beijing as a health data analyst intern.</span>
+          </li>
+          <li class="older">
+            <time datetime="2024-05">May 2024</time>
+            <span>I started a data analyst internship at <a href="#experience">Microsoft</a> in Shanghai, working on SSD failure prediction for Azure.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="publications">
+        <div class="section-head">
+          <h2>
+            <svg class="sketch" viewBox="0 0 48 46" aria-hidden="true">
+              <path fill="var(--yellow)" d="M4 13 29 3l12 29-26 11Z"/>
+              <path fill="var(--paper)" d="M8 7 36 5l4 32-29 2Z"/>
+              <path d="M13 13 29 12M14 18l20-1m-19 6 14-1m-14 6 18-1M15 33l11-1"/>
+              <path d="m38 8 5 2-9 20-5 4v-6Z" fill="var(--yellow)"/>
+            </svg>Publications
+          </h2>
+          <div id="filters" role="group" aria-label="Filter publications" hidden>
+            <button data-filter="featured" aria-pressed="true">Selected</button>
+            <button data-filter="all" aria-pressed="false">All<span> papers</span></button>
+            <button data-filter="agents" aria-pressed="false"><span>AI </span>agents</button>
+            <button data-filter="systems" aria-pressed="false"><span>ML </span>systems</button>
+            <button data-filter="preprint" aria-pressed="false">Preprints</button>
+          </div>
+        </div>
+        <p class="credit">* Equal contribution <span id="count" role="status"></span></p>
+        <div class="papers">
+          <article id="paper-icme" class="featured agents">
+            <a class="thumb" href="assets/figures/icme.webp" aria-label="Enlarge figure. How ICME learns to edit a memory bank from limited feedback.">
+              <img loading="lazy" src="assets/figures/icme.webp" width="1600" height="696" alt="How ICME learns to edit a memory bank from limited feedback.">
+              <span>Fig. 3 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-booktitle="International Conference on Learning Representations">ICLR 2027</span>
+              <h3><a href="https://openreview.net/forum?id=6co6OsqoT3">Information-Constrained Memory Evolution for Self-Improving Language Agents</a></h3>
+              <p class="authors"><strong>Yiyi Lu</strong>, <span>Jiayi Qiu</span>, <span>Wanru Shao</span>, <span>Ruihan Zhu</span>, <span>Saisai Hu</span>, <span>Xander Zhang</span></p>
+              <p>We train a memory editor to decide which lessons an agent should keep, revise or discard.</p>
+              <div class="links">
+                <a href="https://openreview.net/forum?id=6co6OsqoT3"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>OpenReview</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-icme">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-icme" class="result">The editor compares the memory bank before and after each proposed change. With the agent and retriever held fixed, Qwen3-14B solved 69.7% of unseen ALFWorld tasks, compared with 65.8% for Auto-Dreamer across ten paired runs. <span>(Table 1)</span></p>
+            </div>
+          </article>
+          <article id="paper-mobile" class="featured systems">
+            <a class="thumb" href="assets/figures/mobile.webp" aria-label="Enlarge figure. MobileFineTuner running on Android, with live memory use and training progress.">
+              <img loading="lazy" src="assets/figures/mobile.webp" width="1470" height="768" alt="MobileFineTuner running on Android, with live memory use and training progress.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-booktitle="ACM SenSys">SenSys 2027</span>
+              <h3><a href="https://arxiv.org/abs/2512.08211">MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications</a></h3>
+              <p class="authors">Jiaxiang Geng*, Lunyu Zhao*, <strong>Yiyi Lu</strong>*, Bing Luo</p>
+              <p>Our C++ runtime lets users fine-tune language models directly on Android phones.</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2512.08211"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/Edge-Intelligence-Lab/MobileFineTuner"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-mobile">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-mobile" class="result">We combine memory-efficient attention, activation checkpointing, gradient accumulation and parameter sharding. Both 8 GB Huawei phones in our study completed parameter-efficient fine-tuning for all four tested models. <span>(Figure 10 and Table 6)</span></p>
+            </div>
+          </article>
+          <article id="paper-scale" class="featured agents">
+            <a class="thumb" href="assets/figures/scale.webp" aria-label="Enlarge figure. Measuring memory reliability as unrelated conversations accumulate.">
+              <img loading="lazy" src="assets/figures/scale.webp" width="1800" height="1750" alt="Measuring memory reliability as unrelated conversations accumulate.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-booktitle="Advances in Neural Information Processing Systems">NeurIPS 2026</span>
+              <h3><a href="https://arxiv.org/abs/2605.07313">When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory</a></h3>
+              <p class="authors">Jiaqi Shao*, <strong>Yiyi Lu</strong>*, Yunzhen Zhang, Bing Luo</p>
+              <p>We keep the answer and its evidence fixed, then add unrelated conversations to measure when retrieval breaks down.</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2605.07313"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/AndyLu666/memory-at-scale"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-scale">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-scale" class="result">On LongMemEval with Qwen3-32B and a two-call budget, adding 400 sessions reduced HippoRAG’s success rate from 82.6% to 63.5%. LiCoMemory stayed near 78.5%. <span>(Table 1)</span></p>
+            </div>
+          </article>
+          <article id="paper-mem" class="agents">
+            <a class="thumb" href="assets/figures/mem.webp" aria-label="Enlarge figure. An encoder–decoder selects and orders memories for a frozen language model.">
+              <img loading="lazy" src="assets/figures/mem.webp" width="1356" height="1218" alt="An encoder–decoder selects and orders memories for a frozen language model.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-booktitle="Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track">EMNLP 2026 · Industry</span>
+              <h3><a href="https://aclanthology.org/2026.emnlp-industry.136/">Mem-LM: An LM-style Model for Reinforced Memory Selection</a></h3>
+              <p class="authors">Yanhan Huang, Yihao Zhong, Wenwen Ouyang, Xing Tian, Zining Yin, <strong>Yiyi Lu</strong></p>
+              <p>Mem-LM learns which memories to retrieve and in what order to present them to a frozen language model.</p>
+              <div class="links">
+                <a href="https://aclanthology.org/2026.emnlp-industry.136/"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-mem">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-mem" class="result">A small encoder–decoder learns from the quality of the final response. With Qwen-plus, Mem-LM averaged 84.9 across five reasoning benchmarks, compared with 82.6 for MOMENTO. <span>(Table 1)</span></p>
+            </div>
+          </article>
+          <article id="paper-curate">
+            <a class="thumb" href="assets/figures/curate.webp" aria-label="Enlarge figure. Four criteria for assessing whether an open model can be curated.">
+              <img loading="lazy" src="assets/figures/curate.webp" width="1488" height="1020" alt="Four criteria for assessing whether an open model can be curated.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-booktitle="Proceedings of the ACM/IEEE Joint Conference on Digital Libraries">JCDL 2026</span>
+              <h3><a href="https://doi.org/10.1145/3805696.3846021">Visible but Not Yet Curatable: Characterizing the Curatability of Compact and Derived Open LLM Artifacts</a></h3>
+              <p class="authors"><strong>Yiyi Lu</strong>*, Yilai Qian*, Yucheng Jin</p>
+              <p>We trace the links between open models, their source papers and their release histories to see which models can be reliably archived.</p>
+              <div class="links">
+                <a href="https://doi.org/10.1145/3805696.3846021"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/AndyLu666/VNYC-Open_Source_LLM_Study"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-curate">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-curate" class="result">Of 2,214 paper records, 90.7% contained a signal that could help someone discover the model. Only 6.1% met our high-curatability threshold, which also requires evidence of identity, provenance and release readiness. <span>(Table 4)</span></p>
+            </div>
+          </article>
+          <article id="paper-autoeda" class="featured agents systems">
+            <a class="thumb" href="assets/figures/autoeda.webp" aria-label="Enlarge figure. AutoEDA breaks a request into synthesis and placement tasks, checks parameters and runs the design tools.">
+              <img loading="lazy" src="assets/figures/autoeda.webp" width="3000" height="716" alt="AutoEDA breaks a request into synthesis and placement tasks, checks parameters and runs the design tools.">
+              <span>Workflow <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-journal="ACM Transactions on Design Automation of Electronic Systems">ACM TODAES 2026</span>
+              <h3><a href="https://doi.org/10.1145/3842675">AutoEDA: Enabling EDA Flow Automation through Microservice-Based LLM Agents</a></h3>
+              <p class="authors"><strong>Yiyi Lu</strong>*, Hoi Ian Au*, Junyao Zhang, Jingyu Pan, Guanglei Zhou, Yiting Wang, Jingwei Sun, Ang Li, Jianyi Zhang, Hai Li, Yiran Chen</p>
+              <p>AutoEDA translates chip design requests into structured instructions, then checks them before generating executable Tcl scripts.</p>
+              <div class="links">
+                <a href="https://doi.org/10.1145/3842675"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://llm4chip.org/"><svg class="ico" aria-hidden="true"><use href="#external"/></svg>Project</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-autoeda">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-autoeda" class="result">Across ten workflow configurations, AutoEDA used 378 tokens on average to generate a script, compared with 12,870 for the in-context baseline. The two approaches had comparable CodeBLEU scores. <span>(Table 7)</span></p>
+            </div>
+          </article>
+          <article id="paper-iot" class="agents systems">
+            <a class="thumb" href="assets/figures/iot.webp" aria-label="Enlarge figure. How sensor readings travel between microcontrollers, a connection server and MCP clients.">
+              <img loading="lazy" src="assets/figures/iot.webp" width="1482" height="900" alt="How sensor readings travel between microcontrollers, a connection server and MCP clients.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue" data-booktitle="Proceedings of the 2025 ACM Workshop on Wireless Network Testbeds, Experimental Evaluation and Characterization">ACM WiNTECH 2025</span>
+              <h3><a href="https://doi.org/10.1145/3737895.3768303">IoT-MCP: Bridging LLMs and IoT Systems Through Model Context Protocol</a></h3>
+              <p class="authors">Ningyuan Yang, Guanliang Lyu, Mingchen Ma, <strong>Yiyi Lu</strong>, Yiming Li, Zhihui Gao, Hancheng Ye, Jianyi Zhang, Tingjun Chen, Yiran Chen</p>
+              <p>IoT-MCP lets language models read sensors and schedule data collection through a common tool interface.</p>
+              <div class="links">
+                <a href="https://doi.org/10.1145/3737895.3768303"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/Duke-CEI-Center/IoT-MCP-Servers"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-iot">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-iot" class="result">We measured the full path from a request to a sensor response. With an ESP32-S3 over Wi-Fi and Claude 3.5 Haiku, the mean end-to-end response time was 205 ms across ten repetitions of the Basic Task dataset. <span>(Section 4.1 and Figure 4)</span></p>
+            </div>
+          </article>
+          <article id="paper-spml">
+            <div class="schematic" aria-label="Method schematic for pulmonary embolism detection" role="img">
+              <span>CT scans<br><b>3D CNN</b></span>
+              <span>Clinical data<br><b>Tabular models</b></span>
+              <b>Average predictions</b>
+              <small>Method schematic</small>
+            </div>
+            <div class="citation">
+              <span class="venue" data-booktitle="CONF-SPML 2025">CONF-SPML 2025</span>
+              <h3><a href="https://doi.org/10.1049/icp.2025.1018">Research on Multimodal Modal Fusion Application in Pulmonary Embolism Diagnoses</a></h3>
+              <p class="authors">Haonan Deng*, Xinyu Zhang*, <strong>Yiyi Lu</strong>*, Zhongxu Ye*</p>
+              <p>We combine CT scans and clinical records to detect pulmonary embolism.</p>
+              <div class="links">
+                <a href="https://doi.org/10.1049/icp.2025.1018"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-spml">Method <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-spml" class="result">A 3D convolutional network processes CT pulmonary angiography scans. Separate models use clinical measurements, and we average their predictions with the imaging model’s prediction.</p>
+            </div>
+          </article>
+          <article id="paper-aced" class="preprint agents">
+            <a class="thumb" href="assets/figures/aced.webp" aria-label="Enlarge figure. How ACED weighs consensus answers against the outputs of generated programs.">
+              <img loading="lazy" src="assets/figures/aced.webp" width="1601" height="716" alt="How ACED weighs consensus answers against the outputs of generated programs.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue">Preprint · 2026</span>
+              <h3><a href="https://arxiv.org/abs/2610.16635">ACED: Reference-Anchored Aggregation of Natural-Language and Executable Evidence for Mathematical Reasoning</a></h3>
+              <p class="authors"><strong>Yiyi Lu</strong>*, Jiaxiang Geng*, Bing Luo</p>
+              <p>ACED tests when running code gives enough evidence to overturn a language model’s consensus answer to a math problem.</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2610.16635"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-aced">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-aced" class="result">The system keeps the consensus answer unless the alternative clears a calibrated threshold. On GSM8K, ACED-ALL achieved 86.9% accuracy, compared with 82.6% for direct aggregation of Program-of-Thought answers. <span>(Abstract)</span></p>
+            </div>
+          </article>
+          <article id="paper-edge" class="preprint systems">
+            <a class="thumb" href="assets/figures/edge.webp" aria-label="Enlarge figure. From a federated training setup to measurements of time, energy and communication.">
+              <img loading="lazy" src="assets/figures/edge.webp" width="1601" height="878" alt="From a federated training setup to measurements of time, energy and communication.">
+              <span>Fig. 1 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="citation">
+              <span class="venue">Preprint · 2026</span>
+              <h3><a href="https://arxiv.org/abs/2605.08636">EdgeFlowerTune: Evaluating Federated LLM Fine-Tuning Under Realistic Edge System Constraints</a></h3>
+              <p class="authors">Jiaxiang Geng*, <strong>Yiyi Lu</strong>*, Lunyu Zhao*, Yan Gao, Nicholas D. Lane, Bing Luo</p>
+              <p>We measure how much time, energy, memory and network traffic it takes to fine-tune a model across phones and edge GPUs.</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2605.08636"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+                <a href="https://github.com/AndyLu666/EdgeFlowerTune"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+                <button class="result-toggle" hidden aria-expanded="false" aria-controls="result-edge">Results <svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+              </div>
+              <p id="result-edge" class="result">On BoolQ with Qwen2.5-0.5B, SplitLoRA reached 75% accuracy in 0.47 hours, compared with 12.48 hours for FedAvg+LoRA. SplitLoRA transferred slightly more data. <span>(Table 3)</span></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-head">
+          <h2>
+            <svg class="sketch" viewBox="0 0 48 46" aria-hidden="true">
+              <path d="M4 40q3-4 10-2t13-1q8-3 14 0"/>
+              <g transform="rotate(38 26 20)">
+                <path d="M21 5Q23 2 31 4l-.5 28-5 8-5-8Z" fill="var(--yellow)"/>
+                <path d="m21 31 9.5.5M21 11l10 .5m-10-4 10 .5m-6 4v18m-1 7h3"/>
+              </g>
+            </svg>Projects
+          </h2>
+        </div>
+        <h3 class="group-title">Open source</h3>
+        <ul class="projects" id="open-source" aria-label="Open source">
+          <li id="project-mobile">
+            <div class="screens" role="group" aria-label="MobileFineTuner Android screenshots">
+              <a class="thumb" href="assets/figures/phone-overview.webp" aria-label="Enlarge training overview">
+                <img loading="lazy" src="assets/figures/phone-overview.webp" width="864" height="1920" alt="Training progress, loss and memory use in the Android app.">
+                <span>Overview</span>
+              </a>
+              <a class="thumb" href="assets/figures/phone-timeline.webp" aria-label="Enlarge training timeline">
+                <img loading="lazy" src="assets/figures/phone-timeline.webp" width="864" height="1920" alt="Training phases and runtime events on a phone.">
+                <span>Timeline</span>
+              </a>
+              <a class="thumb" href="assets/figures/phone-compare.webp" aria-label="Enlarge comparison of training runs">
+                <img loading="lazy" src="assets/figures/phone-compare.webp" width="864" height="1920" alt="Comparing loss, perplexity and memory across two training runs.">
+                <span>Comparison</span>
+              </a>
+            </div>
+            <div class="project-heading">
+              <h3>MobileFineTuner</h3>
+              <span>On-device training</span>
+            </div>
+            <p>Fine-tune language models on Android with a native C++ engine. The app tracks loss, memory use and training progress in real time.</p>
+            <div class="links">
+              <a href="https://github.com/Edge-Intelligence-Lab/MobileFineTuner"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <a href="https://arxiv.org/abs/2512.08211"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+            </div>
+          </li>
+          <li id="project-edge-project">
+            <a class="thumb" href="assets/figures/edge-project.webp" aria-label="Enlarge the EdgeFlowerTune testbed">
+              <img loading="lazy" src="assets/figures/edge-project.webp" width="1601" height="642" alt="A GPU server coordinates federated training across Android phones and NVIDIA Jetson boards.">
+              <span>Testbed <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="project-heading">
+              <h3>EdgeFlowerTune</h3>
+              <span>Federated learning</span>
+            </div>
+            <p>Compare federated fine-tuning methods on Android phones and Jetson boards. Measure the time, energy and network traffic needed to reach a target accuracy.</p>
+            <div class="links">
+              <a href="https://github.com/AndyLu666/EdgeFlowerTune"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <a href="https://arxiv.org/abs/2605.08636"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+            </div>
+          </li>
+          <li id="project-scale-project">
+            <a class="thumb" href="assets/figures/scale-case.webp" aria-label="Enlarge Figure 14. Two retrieval paths for the same question">
+              <img loading="lazy" src="assets/figures/scale-case.webp" width="1600" height="1486" alt="On the same recipe question, one model exhausted its budget after five retrievals. The other found the answer in one.">
+              <div class="case-key" aria-hidden="true">
+                <strong>Same question</strong>
+                <div><b>5 retrievals</b>Budget exhausted</div>
+                <div><b>1 retrieval</b>Answer found</div>
+              </div>
+              <span>Fig. 14 <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="project-heading">
+              <h3>Memory at Scale</h3>
+              <span>Agent evaluation</span>
+            </div>
+            <p>Test whether an agent can still find the right evidence as its history grows. The benchmark adds unrelated conversations while keeping each question and answer fixed.</p>
+            <div class="links">
+              <a href="https://github.com/AndyLu666/memory-at-scale"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <a href="https://arxiv.org/abs/2605.07313"><svg class="ico" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+            </div>
+          </li>
+          <li id="project-rlhf">
+            <a class="thumb" href="assets/figures/preference-training.svg" aria-label="Enlarge MobileRLHF workflow schematic">
+              <img loading="lazy" src="assets/figures/preference-training.svg" width="840" height="326" alt="Local preference training on Android devices and adapter aggregation on the host.">
+              <span>Workflow schematic <svg class="ico" aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="project-heading">
+              <h3>MobileRLHF</h3>
+              <span>Lab project</span>
+            </div>
+            <p>Android phones learn from local preferences using DPO or KTO. A server averages the LoRA updates with FedAvg while the feedback stays on each phone.</p>
+            <div class="links">
+              <a href="https://github.com/Edge-Intelligence-Lab/MobileRLHF"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>Code</a>
+              <a href="#project-mobile">MobileFineTuner <span aria-hidden="true">↑</span></a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <div class="section-head">
+          <h2>
+            <svg class="sketch" viewBox="0 0 48 46" aria-hidden="true">
+              <path d="M16 14V9q0-5 5-5h7q4 0 4 4v6m-12-1V8h8v5"/>
+              <path d="M4 13Q22 11 44 13l-1 25q-19 2-39 0Z" fill="var(--soft)"/>
+              <path d="M4 24q17 8 39-1M8 35h4m24 0h3"/>
+              <path fill="var(--yellow)" d="M20 24h8v7h-8z"/>
+            </svg>Experience
+          </h2>
+          <div class="related" role="navigation" aria-label="Experience sections">
+            <a href="#research-experience">Research</a>
+            <a href="#internships">Internships</a>
+            <a href="#education">Education</a>
+            <a href="#service">Service</a>
+            <a href="#honors">Honors</a>
+            <a href="#beyond">Beyond the lab</a>
+          </div>
+        </div>
+        <div class="roles">
+          <h3 id="research-experience">Research experience</h3>
+          <ul>
+            <li>
+              <div class="org nus"><img loading="lazy" src="assets/orgs/nus.png" alt="" width="300" height="137"></div>
+              <div>
+                <h4><a href="https://nus.edu.sg/">National University of Singapore</a></h4>
+                <p class="role">Research collaboration <span>Agent memory</span></p>
+                <p>I studied how a language agent can use limited feedback to decide which memories to update. This work led to <a href="#paper-icme">ICME</a>, accepted at ICLR 2027.</p>
+              </div>
+              <span class="period">Apr – Dec 2026</span>
+            </li>
+            <li>
+              <div class="org duke"><img loading="lazy" src="assets/orgs/duke.svg" alt="" width="140" height="50"></div>
+              <div>
+                <h4><a href="https://cei.pratt.duke.edu/">Duke University · CEI Lab</a></h4>
+                <p class="role">Undergraduate Research Assistant</p>
+                <p>With Professors Yiran Chen and Hai Li, I develop agents that translate chip design requests into scripts for <a href="#paper-autoeda">AutoEDA</a> and connect language models to physical sensors through <a href="#paper-iot">IoT-MCP</a>.</p>
+              </div>
+              <span class="period">Jul 2025 – Present</span>
+            </li>
+            <li>
+              <div class="org joint">
+                <img loading="lazy" src="assets/orgs/dku.png" alt="" width="1568" height="503">
+                <img loading="lazy" src="assets/orgs/cambridge.svg" alt="" width="567" height="118">
+              </div>
+              <div>
+                <h4><a href="https://www.dukekunshan.edu.cn/">Duke Kunshan University</a></h4>
+                <p class="role">Undergraduate Researcher</p>
+                <p>I work with Professor Bing Luo on agent memory and on-device learning. Since May 2026, I’ve also worked with Professor Nicholas D. Lane at the <a href="https://www.cam.ac.uk/">University of Cambridge</a> on <a href="#project-edge-project">EdgeFlowerTune</a>.</p>
+              </div>
+              <span class="period">Mar 2024 – Present</span>
+            </li>
+            <li>
+              <div class="org cmu"><img loading="lazy" src="assets/orgs/cmu-stacked.jpg" alt="" width="656" height="446"></div>
+              <div>
+                <h4><a href="https://www.cmu.edu/">Carnegie Mellon University</a></h4>
+                <p class="role">Research project <span>Medical imaging</span></p>
+                <p>Under Professor Pradeep Ravikumar’s guidance, I combined 3D CT images and clinical records to study <a href="#paper-spml">pulmonary embolism detection</a>.</p>
+              </div>
+              <span class="period">Mar – Sep 2024</span>
+            </li>
+          </ul>
+          <h3 id="internships">Internships &amp; campus roles</h3>
+          <ul>
+            <li>
+              <div class="org"><img loading="lazy" src="assets/orgs/pg.svg" alt="" width="720" height="720"></div>
+              <div>
+                <h4><a href="https://www.pg.com/">Procter &amp; Gamble (P&amp;G)</a></h4>
+                <p class="role">Campus Ambassador <span>Greater China HQ, Guangzhou, China</span></p>
+                <p>I organized spring and fall campus recruiting events and analyzed recruitment data to help the team plan outreach.</p>
+              </div>
+              <span class="period">Jul 2025 – Jul 2026</span>
+            </li>
+            <li>
+              <div class="org"><img loading="lazy" src="assets/orgs/casia.jpg" alt="" width="238" height="236"></div>
+              <div>
+                <h4><a href="https://ia.cas.cn/">Institute of Automation, Chinese Academy of Sciences</a></h4>
+                <p class="role">Health Data Analyst Intern <span>Beijing, China</span></p>
+                <p>I analyzed GAD-7 survey responses to study how anxiety scores varied across demographic groups. I compared regression models and tested whether different clustering methods identified similar groups.</p>
+              </div>
+              <span class="period">Dec 2024 – Jan 2025</span>
+            </li>
+            <li>
+              <div class="org"><img loading="lazy" src="assets/orgs/microsoft.png" alt="" width="216" height="46"></div>
+              <div>
+                <h4><a href="https://www.microsoft.com/">Microsoft</a></h4>
+                <p class="role">Data Analyst Intern <span>Shanghai, China</span></p>
+                <p>I built Python pipelines for predicting SSD failures in Azure using decision trees and AdaBoost. I also worked on malware detection with Windows Defender data.</p>
+              </div>
+              <span class="period">May – Jun 2024</span>
+            </li>
+          </ul>
+        </div>
+        <div class="profile">
+          <div class="education">
+            <h3 id="education">
+              <svg class="sketch" viewBox="0 0 34 32" aria-hidden="true">
+                <path d="M7 15v8q9 7 19 0v-9" fill="var(--soft)"/>
+                <path d="M2 12 17 5l15 7-15 7Z" fill="var(--paper)"/>
+                <path d="m17 12 12 2v8"/><path d="m29 20-2 6 4-1Z" fill="var(--yellow)"/>
+              </svg>Education
+            </h3>
+            <div class="degree">
+              <h4>B.S. in Data Science</h4>
+              <span class="period">Expected <time datetime="2027-06">Jun 2027</time></span>
+            </div>
+            <ul class="schools">
+              <li>
+                <a href="https://www.dukekunshan.edu.cn/">
+                  <span class="org"><img loading="lazy" src="assets/orgs/dku.png" alt="" width="1568" height="503"></span>
+                  <span><strong>Duke Kunshan University</strong>Kunshan, China</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://duke.edu/">
+                  <span class="org duke"><img loading="lazy" src="assets/orgs/duke.svg" alt="" width="140" height="50"></span>
+                  <span><strong>Duke University</strong>Durham, NC, USA</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="records">
+            <div>
+              <h3 id="service">
+                <svg class="sketch" viewBox="0 0 34 32" aria-hidden="true">
+                  <path d="m5 5 18-2 2 24-18 2Z" fill="var(--soft)"/>
+                  <path d="m10 11 8-1m-7 5 5-.5m-4 5 2-.2"/>
+                  <path d="m28 7 4 3-10 13-5 2 1-5Z" fill="var(--yellow)"/>
+                  <path d="m18 20 4 3m4-13 3 2"/>
+                </svg>Academic service
+              </h3>
+              <dl class="reviewing">
+                <dt>Conference reviewer</dt>
+                <dd>ICLR · DATE · ASP-DAC <span>2027</span></dd>
+                <dd>NeurIPS <span>2025</span></dd>
+                <dt>Journal reviewer</dt>
+                <dd>Nature Communications <span>2026</span></dd>
+                <dt>ACL Rolling Review (ARR)</dt>
+                <dd>Reviewer <span>October cycle</span></dd>
+              </dl>
+            </div>
+            <div>
+              <h3 id="honors">
+                <svg class="sketch" viewBox="0 0 34 32" aria-hidden="true">
+                  <path d="m12 17-4 13 6-3 3 3 3-12m3-1 4 12-5-2-2 3-3-10" fill="var(--soft)"/>
+                  <circle cx="17" cy="12" r="9.6" fill="var(--yellow)"/>
+                  <path d="m13 12 3 3 5-6"/>
+                </svg>Honors &amp; awards
+              </h3>
+              <ul class="awards">
+                <li>
+                  <strong>Dean’s List with Distinction</strong>
+                  <span>3 consecutive terms</span>
+                  <small>Spring 2025 · Fall 2025 · Spring 2026</small>
+                </li>
+                <li><strong>GenScript Corporation Scholarship Fund</strong><span>Jul 2025</span></li>
+                <li><strong>Outstanding Peer Mentor Award</strong><span>2024–25</span></li>
+                <li><strong>Dean’s List</strong><span>Fall 2024</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="beyond">
+            <div>
+              <h3 id="beyond">
+                <svg class="sketch" viewBox="0 0 34 32" aria-hidden="true">
+                  <path d="M4 23q14-2 26 0M10 28l14-1M17 3v4M6 8l3 3m19-3-3 3M2 17h4m22 0h4"/>
+                  <path d="M9 22C7 9 27 8 25 22Z" fill="var(--yellow)"/>
+                </svg>Beyond the lab
+              </h3>
+              <p>I organize cultural events for international students at DKU. I’ve also mentored first-year students and helped manage the Piano&nbsp;Society’s budget.</p>
+              <details class="activities">
+                <summary>Campus activities <svg class="ico" aria-hidden="true"><use href="#down"/></svg></summary>
+                <ul>
+                  <li><strong>International Student Services</strong><span>Aug 2024 – Present</span>
+                    <p>I help international students with visa questions and organize cultural events.</p></li>
+                  <li><strong>Peer Mentor, Academic Advising</strong><span>Aug 2024 – Jul 2025</span>
+                    <p>I worked with first-year students on course selection and career planning.</p></li>
+                  <li><strong>Assistant Treasurer, Piano Society</strong><span>Jul 2024 – Jan 2025</span>
+                    <p>I helped the club president manage the budget and allocate funds.</p></li>
+                  <li><strong>Core Member, Consulting Club</strong><span>Sep 2023 – Sep 2024</span></li>
+                  <li><strong>Community volunteer</strong><span>Mar &amp; Aug 2024</span>
+                    <p>I helped introduce local schoolchildren in Kunshan to traditional Chinese culture.</p></li>
+                </ul>
+              </details>
+            </div>
+            <a href="life.html" class="life-note">
+              <svg viewBox="0 0 130 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 49c33 8 48-31 28-24-17 6 8 38 39 17" stroke-dasharray="3 5"/>
+                <g transform="rotate(9 92 33)">
+                  <path d="M64 15h56v38H64z" fill="var(--soft)"/>
+                  <path d="m65 16 26 23 28-23M66 52l18-19m34 18-18-18"/>
+                  <path d="M92 31c-5-8-14 0 0 10 14-10 5-18 0-10" fill="var(--yellow)"/>
+                </g>
+                <path d="m58 5-1 7m-9 0 5 4m68 43 5 4"/>
+              </svg>
+              <span>Life in postcards ↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog id="viewer" aria-labelledby="figure-title" aria-describedby="figure-caption">
+    <div class="viewer-bar">
+      <h3 id="figure-title"></h3>
+      <form method="dialog">
+        <button aria-label="Close figure" autofocus><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </form>
+    </div>
+    <div id="figure-pane" tabindex="0" role="region" aria-label="Figure"><img alt=""></div>
+    <div class="viewer-foot">
+      <p id="figure-caption" aria-live="polite"></p>
+      <div class="viewer-tools">
+        <div class="browse-figures" hidden>
+          <button type="button" id="previous-figure" aria-label="Previous figure"><svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+          <span id="figure-count" aria-live="polite"></span>
+          <button type="button" id="next-figure" aria-label="Next figure"><svg class="ico" aria-hidden="true"><use href="#down"/></svg></button>
+        </div>
+        <button id="zoom" aria-controls="figure-pane" aria-pressed="false">Zoom in</button>
+        <a target="_blank" rel="noopener">Full size <svg class="ico" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="bibtex" aria-labelledby="cite-heading">
+    <div class="viewer-bar">
+      <h3 id="cite-heading">BibTeX</h3>
+      <form method="dialog">
+        <button aria-label="Close citation" autofocus><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </form>
+    </div>
+    <textarea aria-label="BibTeX citation" rows="12" readonly></textarea>
+    <div class="viewer-foot">
+      <span role="status"></span>
+      <button id="copy-cite">Copy BibTeX</button>
+    </div>
+  </dialog>
+  <footer>
+    <div class="wrap">
+      <div>
+        <span class="hand">Say hello!</span>
+        <a href="mailto:czluyiyi@gmail.com">czluyiyi@gmail.com <svg class="ico" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <a href="#about">Back to top <svg class="ico" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

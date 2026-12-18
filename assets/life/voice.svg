@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 338 190" fill="none">
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <path d="M1 0V5" stroke="#4169bb" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g stroke="#2353ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <!-- The five lines open out as the melody rises. -->
+    <g stroke="#5176c5" stroke-width="1.35">
+      <path d="M96 66C175-28 220 154 320 41"/>
+      <path d="M97 74C176-19 221 165 322 49"/>
+      <path d="M98 82C177-9 222 174 324 58"/>
+      <path d="M99 90C178 1 223 183 325 67"/>
+      <path d="M100 98C179 11 224 192 327 77"/>
+    </g>
+    <!-- Treble clef and a short phrase -->
+    <g transform="translate(148 65) rotate(4)">
+      <path d="M-3 7C-15 0 1-15 11-5 24 10 1 24-13 12-34-6 10-29 2-44-10-36 6 9 6 24c0 15-21 11-18 1 2-6 11-2 7 3q-1 2-4 1c4 4 13 4 13-5C3 2-16-37 1-52 16-34-11-22-15-5c-5 21 26 25 26 9C11-5-6-4-3 7Z" stroke-width=".7" fill="#3466be"/>
+    </g>
+    <path d="M199 90l4-38m32 9-4 39" stroke-width="3"/>
+    <path d="M203 52l32 9-1 7-32-9Z" fill="#ffd365" stroke-width="2.6"/>
+    <g fill="#ffd365" stroke-width="2.4">
+      <ellipse cx="192" cy="91" rx="8.6" ry="5.6" transform="rotate(-24 192 91)"/>
+      <ellipse cx="224" cy="101" rx="8.6" ry="5.6" transform="rotate(-24 224 101)"/>
+      <path d="M276 89l-5-42q5 10 13 14 9 6 4 16 1-10-14-13L277 88Z" fill="#2353ad"/>
+      <ellipse cx="269" cy="91" rx="9.2" ry="6" transform="rotate(-29 269 91)"/>
+    </g>
+    <!-- Base, cable and swivel -->
+    <g opacity=".76" stroke-width="1.35">
+      <path d="M13 163q58-2 137 0m-127 7 36-1m39 0 40-1"/>
+      <path d="m22 159 38-6-24 7 42-3m18 5 52-8-26 7 35-3-14 4" stroke-width="1"/>
+    </g>
+    <path d="M100 156c46 6 82-21 101-11 18 11-16 24-21 14-8-16 46-6 72-20" stroke-width="2.5"/>
+    <g transform="translate(251 139) rotate(-22)">
+      <path d="M13-2h19q6 2 0 4H13Z" fill="#ffd365"/>
+      <path d="M-1-4h16V5H-1Z" fill="#e1ecff"/>
+      <path d="M4-3v7m7-7v7m16-6v4" stroke-width="1.4"/>
+    </g>
+    <path d="M43 158c0-13 70-14 72-1l-1 6q-38 8-71 0Z" fill="#b7d4fc"/>
+    <path d="M43 158c4-5 9-11 16-12q19-4 40 0 10 2 16 11c-6 6-64 6-72 1Z" fill="#e1ecff"/>
+    <path d="M73 114h12l-1 37q-5 3-12 0Z" fill="#fffefa"/>
+    <path d="M81 120v29m-31 7q6-6 16-7m22 4 11-1-9 3 15-1-8 2" stroke-width="1.2"/>
+    <path d="M70 119h17l-1 9q-7 2-16 0Z" fill="#ffd365"/>
+    <path d="M37 73h7c0 30 10 40 35 40s35-13 35-40h7c0 33-13 47-42 47S37 104 37 73Z" fill="#b7d4fc"/>
+    <path d="M35 70h13v11H35zm77 0h11v11h-11z" fill="#ffd365"/>
+    <!-- Ribbed microphone shell -->
+    <g transform="rotate(-12 79 75)">
+      <path d="M48 49c0-20 8-33 31-33s31 13 31 33v28c0 21-10 30-31 30S48 97 48 77Z" fill="#e1ecff"/>
+      <path d="M49 50c0-24 13-33 31-33 7 0 16 2 21 8-26-9-39 6-39 28v28q0 13 7 23c-17-4-20-16-20-27Z" fill="#fffefa" stroke="none"/>
+      <path d="M101 28q8 7 8 23v24q2 30-28 31c18-11 15-24 16-39q4-10 4-39Z" fill="url(#hatch)" stroke="none"/>
+      <path d="M64 27q-3 4-3 9m11-12-1 10m8-11v11m7-10 1 10m7-8 3 10M65 90l2 6m5-6 1 9m6-9v10m7-10-1 9m8-9-2 7" stroke-width="3.4"/>
+      <path d="M55 46q17-6 48-1M54 55q23-5 50-1M54 64q18-3 50-1M55 73q22-1 48 0m-46 9q24 2 44 0" stroke-width="4"/>
+      <path d="M74 41q5-2 10 0l-1 45q-5 1-9 0Z" fill="#ffd365"/>
+      <circle cx="79" cy="62" r="7.5" fill="#fffefa"/>
+      <circle cx="79" cy="62" r="3" fill="#2353ad" stroke="none"/>
+    </g>
+    <path d="M27 58l-12-2m15-10L18 36m14-8-3-11M300 137l8 8m-6-20 11-1m-25 20 1 8" stroke="#e9ac26" stroke-width="3.5"/>
+    <path d="M250 19q0 10 9 11-8 1-9 12-1-10-9-12 8-1 9-11Zm-53 96q1 7 7 8-6 0-7 8-1-7-7-8 6-1 7-8Z" fill="#ffd365" stroke="#e9ac26" stroke-width="1.6"/>
+  </g>
+</svg>

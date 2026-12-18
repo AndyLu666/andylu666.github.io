@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life in postcards · Yiyi Lu</title>
+  <meta name="description" content="A travel and food photo journal by Yiyi Lu, with a few notes on sports, singing, mobile games and anime.">
+  <link rel="canonical" href="https://andylu666.github.io/life.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andylu666.github.io/life.html">
+  <meta property="og:title" content="Life in postcards · Yiyi Lu">
+  <meta property="og:description" content="A travel and food photo journal by Yiyi Lu, with a few notes on sports, singing, mobile games and anime.">
+  <meta property="og:image" content="https://andylu666.github.io/assets/share-life.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yiyi Lu’s postcards from New York and a table full of dim sum.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch { /* The light theme also works without storage. */ }
+  </script>
+  <link rel="icon" href="assets/plane.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="life.css">
+  <script defer src="life.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#journal">Skip to journal</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="stamp-star" viewBox="0 0 32 32">
+      <path d="M15 3q1-2 2 0l3.8 7.8 8.6 1.2q2 .4.5 2L24 20.3l1.4 8q.3 2-1.6.9l-7.7-4.1-7.9 4.2q-2 .8-1.5-1.3l1.5-8L2 14q-1.3-1.5.6-1.9l8.6-1.3Z" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24">
+      <path d="M21 14.2A9.5 9.5 0 0 1 9.9 3 9.25 9.25 0 1 0 21 14.2Z"/>
+      <path d="M17 3v5m-2.5-2.5h5" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20m0-16-1.6 1.6M5.6 18.4 4 20"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="index.html" aria-label="Yiyi Lu, home" class="signature">
+        <svg viewBox="0 0 157 62" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" aria-hidden="true">
+          <path d="M4 22C5 13 14 4 15 10c.7 5-9 25-1 22C22 29 38 2 35 10 30 25 11 59 8 54 4 49 33 27 43 22 34 43 51 29 55 21c-9 21 3 13 13-1-6 12-20 40-25 35-4-6 21-24 34-33-7 12-2 14 8 6M46 14l2-3m33 3 2-3M91 35c10-7 37-36 27-31-8 4-24 41-20 36 12-10 23-17 33-21-17 22 1 12 10 0-6 12-1 12 9 4"/>
+          <path d="M63 48c23-7 63-12 84-12" stroke-width="2.2"/>
+        </svg>
+      </a>
+      <nav id="navigation" aria-label="Life">
+        <a href="#travel">Travel</a>
+        <a href="#food">Food</a>
+        <a href="#sports">Sports</a>
+        <a href="#music">Music</a>
+        <a href="#games">Games</a>
+        <a href="#anime">Anime</a>
+      </nav>
+      <div class="actions">
+        <a href="index.html" class="return"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+        <button id="theme" aria-label="Switch to dark theme" hidden>
+          <svg class="ico" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="journal">
+    <div class="cover">
+      <div class="wrap intro-life">
+        <div class="title">
+          <h1>Life in <em>postcards<svg viewBox="0 0 320 24" preserveAspectRatio="none" aria-hidden="true">
+            <path fill="none" stroke="var(--yellow)" stroke-width="10" d="M5 15Q162-2 315 12"/>
+            <path fill="none" stroke="var(--pen)" stroke-linecap="round" stroke-width="2.4" d="M2 18Q137 0 310 14M70 20q87-8 146-4"/>
+          </svg></em></h1>
+          <p>For every skyline in my camera roll, there are at least three photos of dinner.</p>
+          <a class="flight-link" href="#travel" aria-label="Explore the map">
+            <svg class="itinerary" viewBox="0 0 370 82" fill="none" aria-hidden="true">
+              <path d="M5 29c21 36 92 36 123 7 32-29-12-47-21-16-10 35 63 67 126 30 40-24 56-29 84-27" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 7"/>
+              <image href="assets/plane.svg" x="306" y="1" width="48" height="48" transform="rotate(17 330 25)"/>
+            </svg>
+          </a>
+        </div>
+        <div class="pair">
+          <a class="print" href="assets/life/liberty.webp" data-book="Travel">
+              <img src="assets/life/liberty-s.webp" width="500" height="750" alt="A nighttime portrait with the Statue of Liberty glowing in the background.">
+              <span>Lady Liberty</span>
+            </a>
+          <a class="print" href="assets/life/dumplings.webp" data-book="Food">
+              <img src="assets/life/dumplings-s.webp" width="750" height="563" alt="Steamed dumplings in bamboo baskets covering the table.">
+              <span>Just one more</span>
+            </a>
+          <svg class="rays" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4" aria-hidden="true">
+            <path d="m8 24 2-18m11 22 15-17m-8 27 15-5"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <section id="travel">
+        <div class="section-head">
+          <h2><svg class="sketch" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="25" r="18.5" fill="var(--soft)"/><circle cx="24" cy="25" r="15" fill="var(--paper)"/>
+            <path d="m15 34 5-14 14-5-5 14Z" fill="var(--yellow)"/><path d="m15 34 5-14 9 9Z" fill="var(--soft)"/>
+            <path d="M24 6C16-1 32-1 24 6M24 10v3m0 24v3m12-15h3m-30 0h3"/>
+          </svg>Places I’ve been</h2>
+          <span class="hand tally">12 countries</span>
+        </div>
+        <div class="atlas">
+          <div class="map-paper">
+            <div class="map-window" role="img" aria-label="World map of the places I’ve visited, listed by region.">
+              <img class="land" width="1080" height="516" alt="" src="assets/life/world.svg">
+              <svg class="pins" aria-hidden="true" viewBox="0 0 1080 516">
+                <g data-region="world">
+                  <g data-area="nordic"><circle cx="567" cy="83.52" r="6.9"/><circle cx="588" cy="93.96" r="6.9"/><circle cx="568.5" cy="104.75" r="6.9"/><circle cx="618" cy="76.56" r="6.9"/></g>
+                  <g data-area="east"><circle cx="855" cy="177.48" r="6.9"/><circle cx="954" cy="172.96" r="6.9"/><circle cx="922.8" cy="173.65" r="6.9"/></g>
+                  <g data-area="south"><circle cx="840.3" cy="250.56" r="6.9"/><circle cx="845.7" cy="283.27" r="6.9"/><circle cx="851.46" cy="294.58" r="6.9"/></g>
+                  <g data-area="america"><circle cx="225" cy="107.88" r="6.9"/><circle cx="249" cy="167.04" r="6.9"/><circle cx="73.5" cy="231.07" r="6.9"/></g>
+                </g>
+                <g data-region="nordic" data-zoom="5.6" data-x="-258.5185" data-y="-40.0775" hidden>
+                  <path d="M383 261l-43 2"/><circle cx="383" cy="261" r="11"/><text x="327" y="273" text-anchor="end">Norway</text>
+                  <path d="M501 319l56 20"/><circle cx="501" cy="319" r="11"/><text x="570" y="349" text-anchor="start">Sweden</text>
+                  <path d="M392 380l-43 47"/><circle cx="392" cy="380" r="11"/><text x="336" y="437" text-anchor="end">Denmark</text>
+                  <path d="M669 222l52 -12"/><circle cx="669" cy="222" r="11"/><text x="734" y="220" text-anchor="start">Finland</text>
+                </g>
+                <g data-region="east" data-zoom="2.95" data-x="-190.3704" data-y="-47.1899" hidden>
+                  <path d="M466 280l-32 54"/><circle cx="466" cy="280" r="11"/><text x="421" y="344" text-anchor="end">China</text>
+                  <path d="M758 267l49 -34"/><circle cx="758" cy="267" r="11"/><text x="820" y="243" text-anchor="start">Japan</text>
+                  <path d="M666 269l-39 -77"/><circle cx="666" cy="269" r="11"/><text x="614" y="202" text-anchor="end">South Korea</text>
+                </g>
+                <g data-region="south" data-zoom="4.6" data-x="-312.0370" data-y="-191.5891" hidden>
+                  <path d="M495 164l-66 -19"/><circle cx="495" cy="164" r="11"/><text x="416" y="155" text-anchor="end">Thailand</text>
+                  <path d="M520 314l-50 -12"/><circle cx="520" cy="314" r="11"/><text x="457" y="312" text-anchor="end">Malaysia</text>
+                  <path d="M547 366l60 61"/><circle cx="547" cy="366" r="11"/><text x="620" y="437" text-anchor="start">Singapore</text>
+                </g>
+                <g data-region="america" data-zoom="1.85" data-x="0.8380" data-y="-6.2888" hidden>
+                  <path d="M425 167l29 -48"/><circle cx="425" cy="167" r="11"/><text x="467" y="129" text-anchor="start">Canada</text>
+                  <path d="M470 277l39 39"/><circle cx="470" cy="277" r="11"/><text x="522" y="326" text-anchor="start">United States</text>
+                  <path d="M145 395l40 22"/><circle cx="145" cy="395" r="11"/><text x="198" y="427" text-anchor="start">Hawaiʻi</text>
+                </g>
+              </svg>
+            </div>
+            <div class="spots" aria-hidden="true" hidden></div>
+            <svg class="rose" viewBox="0 0 60 74" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M26 13V3l8 10V3M10 45h40M30 20v49"/>
+              <circle cx="30" cy="45" r="17"/><path d="m8 45 18-4 4-21 4 21 18 4-18 4-4 20-4-20Z" fill="var(--paper)"/>
+              <path d="m30 45 4-4-4-21Zm0 0-4 4 4 20Z" fill="var(--pen)"/>
+            </svg>
+            <button type="button" class="world" hidden><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg>World view</button>
+          </div>
+          <div class="regions" role="group" aria-label="Explore the map by region">
+            <button data-area="nordic" type="button" aria-pressed="false" disabled>
+              <strong>Northern Europe<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></strong>
+              <span>Norway, Sweden, Denmark, Finland</span>
+            </button>
+            <button data-area="east" type="button" aria-pressed="false" disabled>
+              <strong>East Asia<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></strong>
+              <span>China, Japan, South Korea</span>
+            </button>
+            <button data-area="south" type="button" aria-pressed="false" disabled>
+              <strong>Southeast Asia<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></strong>
+              <span>Thailand, Malaysia, Singapore</span>
+            </button>
+            <button data-area="america" type="button" aria-pressed="false" disabled>
+              <strong>North America<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></strong>
+              <span>Canada, United States (including Hawaiʻi)</span>
+            </button>
+          </div>
+          <p class="visually-hidden" id="map-status" role="status"></p>
+        </div>
+        <div class="album" id="on-the-road">
+          <div class="album-head"><h3>From the road</h3><div class="pager" hidden>
+            <button type="button" class="prev" aria-label="Previous travel photos"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <span class="counter" aria-live="polite"></span>
+            <button type="button" class="next" aria-label="Next travel photos"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div></div>
+          <ul class="strip"><li><a class="print" href="assets/life/osaka.webp" data-book="Travel">
+              <img src="assets/life/osaka-s.webp" width="563" height="750" alt="Tsūtenkaku above the shop signs in Osaka’s Shinsekai district." loading="lazy">
+              <span>Osaka, looking up</span>
+            </a></li>
+            <li><a class="print" href="assets/life/blue-hour.webp" data-book="Travel">
+              <img src="assets/life/blue-hour-s.webp" width="750" height="500" alt="City lights reflected across the harbor at dusk." loading="lazy">
+              <span>Blue hour</span>
+            </a></li>
+            <li><a class="print" href="assets/life/shanghai.webp" data-book="Travel">
+              <img src="assets/life/shanghai-s.webp" width="563" height="750" alt="Sunlight on a stone building at a street corner in Shanghai." loading="lazy">
+              <span>Shanghai in the sun</span>
+            </a></li>
+            <li><a class="print" href="assets/life/hawaii.webp" data-book="Travel">
+              <img src="assets/life/hawaii-s.webp" width="750" height="750" alt="A ship off the coast of Hawaiʻi, seen from a path above the surf." loading="lazy">
+              <span>Hawaiʻi, sea level</span>
+            </a></li>
+            <li><a class="print" href="assets/life/towers.webp" data-book="Travel">
+              <img src="assets/life/towers-s.webp" width="500" height="750" alt="Palm trees and skyscrapers in the fading light." loading="lazy">
+              <span>Between the towers</span>
+            </a></li>
+            <li><a class="print" href="assets/life/globe.webp" data-book="Travel">
+              <img src="assets/life/globe-s.webp" width="562" height="750" alt="A souvenir photo in front of the Universal globe in the mist." loading="lazy">
+              <span>A little movie magic</span>
+            </a></li>
+            <li><a class="print" href="assets/life/mauna-ulu.webp" data-book="Travel">
+              <img src="assets/life/mauna-ulu-s.webp" width="563" height="750" alt="An expanse of dark volcanic rock at Mauna Ulu on Hawaiʻi Island." loading="lazy">
+              <span>Mauna Ulu, Hawaiʻi</span>
+            </a></li>
+            <li><a class="print" href="assets/life/toast.webp" data-book="Travel">
+              <img src="assets/life/toast-s.webp" width="500" height="750" alt="A drink raised to the camera under a striped awning." loading="lazy">
+              <span>A toast to the trip</span>
+            </a></li></ul>
+        </div>
+      </section>
+
+      <section id="food">
+        <div class="section-head">
+          <h2><svg class="sketch" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M5 23q1 15 18 17 16-1 19-17z" fill="var(--soft)"/><path d="m17 40-1 3h14l-1-3"/>
+            <ellipse cx="23.5" cy="23" rx="18.5" ry="4" fill="var(--yellow)"/>
+            <path d="m26 23 15-19M30 24 46 8M9 30q2 4 7 5M13 16q-3-3 0-6m6 5c-4-5 5-6 1-11m4 10q3-3 1-5"/>
+          </svg>At the table</h2>
+          <span class="hand">Camera eats first!</span>
+        </div>
+        <div class="album meals">
+          <ul class="strip"><li><a class="print" href="assets/life/roll.webp" data-book="Food">
+              <img src="assets/life/roll-s.webp" width="750" height="563" alt="Lobster in a toasted roll with chips, slaw and a wedge of lemon." loading="lazy">
+              <span>Lobster roll</span>
+            </a></li>
+            <li><a class="print" href="assets/life/sashimi.webp" data-book="Food">
+              <img src="assets/life/sashimi-s.webp" width="750" height="563" alt="A selection of sashimi with salmon roe and wasabi on a black platter." loading="lazy">
+              <span>Sashimi</span>
+            </a></li>
+            <li><a class="print" href="assets/life/berries.webp" data-book="Food">
+              <img src="assets/life/berries-s.webp" width="750" height="563" alt="A dessert made with pale strawberries and a bow on top." loading="lazy">
+              <span>Strawberries & cream</span>
+            </a></li>
+            <li><a class="print" href="assets/life/skillet.webp" data-book="Food">
+              <img src="assets/life/skillet-s.webp" width="750" height="500" alt="A flame flickers above a sizzling skillet." loading="lazy">
+              <span>Still sizzling</span>
+            </a></li>
+            <li><a class="print" href="assets/life/soup.webp" data-book="Food">
+              <img src="assets/life/soup-s.webp" width="750" height="500" alt="A swirl of cream on a dark soup in a white cup." loading="lazy">
+              <span>One last swirl</span>
+            </a></li>
+            <li><a class="print" href="assets/life/octopus.webp" data-book="Food">
+              <img src="assets/life/octopus-s.webp" width="750" height="500" alt="A curled octopus tentacle with a slice of lemon." loading="lazy">
+              <span>Octopus & lemon</span>
+            </a></li>
+            <li><a class="print" href="assets/life/brunch.webp" data-book="Food">
+              <img src="assets/life/brunch-s.webp" width="750" height="563" alt="A brunch platter with sausages, toast, salad and eggs." loading="lazy">
+              <span>A table for sharing</span>
+            </a></li>
+            <li><a class="print" href="assets/life/sushi.webp" data-book="Food">
+              <img src="assets/life/sushi-s.webp" width="562" height="750" alt="A wooden table set with sushi rolls and sliced fish." loading="lazy">
+              <span>Roll call</span>
+            </a></li>
+            <li><a class="print" href="assets/life/mango.webp" data-book="Food">
+              <img src="assets/life/mango-s.webp" width="750" height="563" alt="A dark purple dessert with mango cubes and a small bowl of sauce." loading="lazy">
+              <span>Mango on the side</span>
+            </a></li>
+            <li><a class="print" href="assets/life/chilli.webp" data-book="Food">
+              <img src="assets/life/chilli-s.webp" width="750" height="500" alt="A bright plate of seafood, red onion and a crisp garnish." loading="lazy">
+              <span>A little heat</span>
+            </a></li>
+            <li><a class="print" href="assets/life/hotpot.webp" data-book="Food">
+              <img src="assets/life/hotpot-s.webp" width="750" height="562" alt="Thinly sliced meat, greens and dipping sauces around a hot pot." loading="lazy">
+              <span>Hot pot for everyone</span>
+            </a></li>
+            <li><a class="print" href="assets/life/sweets.webp" data-book="Food">
+              <img src="assets/life/sweets-s.webp" width="562" height="750" alt="Two red skewers rising above a moss-green presentation." loading="lazy">
+              <span>Two sweet bites</span>
+            </a></li></ul>
+          <div class="pager" hidden>
+            <button type="button" class="prev" aria-label="Previous food photos"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <span class="counter" aria-live="polite"></span>
+            <button type="button" class="next" aria-label="Next food photos"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <div class="pastimes">
+        <section id="sports">
+          <h2>On the court</h2>
+          <p>I’m always up for a game of badminton, tennis or table&nbsp;tennis. I enjoy basketball and football, too.</p>
+          <button type="button" class="doodle" id="bounce" disabled>
+            <span class="ink">
+              <img src="assets/court.svg" width="338" height="190" alt="">
+              <img class="basketball" src="assets/life/basketball.svg" width="338" height="190" alt="">
+            </span>
+            <span class="cue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18Q7-9 12 18q5-15 10 0M1 21h22"/></svg>Bounce the ball</span>
+          </button>
+        </section>
+        <section id="music">
+          <h2>Behind the mic</h2>
+          <p>I earned Grade 10 in both <strong>bel canto</strong> and <strong>Chinese folk singing</strong> through the Central Conservatory of Music.</p>
+          <button type="button" class="doodle" id="melody" disabled>
+            <span class="ink">
+              <img src="assets/life/voice.svg" width="338" height="190" alt="">
+              <span class="notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i></span>
+            </span>
+            <span class="cue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg><span>Play a tune</span></span>
+          </button>
+        </section>
+      </div>
+
+      <section id="games">
+        <div class="play-intro">
+          <h2><svg class="sketch" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M17 13q-10-3-12 10L2 35q1 9 8 4l7-8h14l7 8q8 4 8-4l-4-15q-3-11-13-7z" fill="var(--soft)"/>
+            <path d="M10 22h10m-5-5v10M24 13q-1-7 5-7t6-3" stroke-width="2.6"/>
+            <g fill="var(--yellow)"><circle cx="30" cy="24" r="2.4"/><circle cx="36" cy="19" r="2.4"/></g>
+          </svg>Pocket arcade</h2>
+          <p>My MacBook Pro gets the papers.<br>My iPhone gets the games.</p>
+          <img class="ink" src="assets/life/desk.svg" width="330" height="126" loading="lazy" alt="My MacBook Pro, iPhone and a smiling cup of coffee.">
+        </div>
+        <div class="phone">
+          <div class="status-line" aria-hidden="true">
+            <span>20:20</span>
+            <svg viewBox="0 0 62 14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2">
+              <path d="M2 11V9m4 2V7m4 4V5m4 6V3M21 5q6-6 13 0m-10 3q3.5-3 7 0m-4 3h1"/>
+              <rect x="41" y="2" width="17" height="10" rx="2" stroke-width="1.6"/><path d="M61 6v2"/>
+              <rect x="43" y="4" width="11" height="6" rx="1" stroke="none" fill="var(--yellow)"/>
+            </svg>
+          </div>
+          <div class="apps">
+            <a class="favorite" href="assets/life/game-star-rail.jpg" data-kind="Turn-based RPG" data-note="A window seat on the Astral Express, please.">
+              <img src="assets/life/game-star-rail.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>Honkai: Star Rail</span>
+            </a>
+            <a class="favorite" href="assets/life/game-genshin.jpg" data-kind="Open world" data-note="That chest on the cliff can’t be that far away.">
+              <img src="assets/life/game-genshin.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>Genshin Impact</span>
+            </a>
+            <a class="favorite" href="assets/life/game-waves.jpg" data-kind="Action RPG" data-note="A detour for one more Echo. The quest can wait.">
+              <img src="assets/life/game-waves.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>Wuthering Waves</span>
+            </a>
+            <a class="favorite" href="assets/life/game-pubg.jpg" data-kind="Battle royale" data-note="Where are we dropping?">
+              <img src="assets/life/game-pubg.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>PUBG MOBILE</span>
+            </a>
+            <a class="favorite" href="assets/life/game-royale.jpg" data-kind="Strategy" data-note="One tower left. One elixir short.">
+              <img src="assets/life/game-royale.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>Clash Royale</span>
+            </a>
+            <a class="favorite" href="assets/life/game-nba.png" data-kind="Basketball" data-note="Down by two. Three seconds left. Take the three?">
+              <img src="assets/life/game-nba.png" alt="" width="512" height="512" loading="lazy">
+              <span>NBA 2K20</span>
+            </a>
+            <a class="favorite" href="assets/life/game-kingdom.jpg" data-kind="Tower defense" data-note="All those towers and one goblin slips through.">
+              <img src="assets/life/game-kingdom.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>Kingdom Rush</span>
+            </a>
+            <a class="favorite" href="assets/life/game-minecraft.jpg" data-kind="Sandbox" data-note="Just one more block before sunset.">
+              <img src="assets/life/game-minecraft.jpg" alt="" width="512" height="512" loading="lazy">
+              <span>Minecraft</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="anime">
+        <div class="section-head">
+          <h2><svg class="sketch" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="m12 4 8 8M36 3l-8 9" stroke-width="3.3"/>
+            <path d="M9 12Q3 12 3 18v17q0 6 6 6h29q7 0 7-6V18q0-6-6-6z" fill="var(--soft)" stroke-width="2.5"/>
+            <path d="m11 26 7-3m12 0 7 3M11 41v3m26-3v3" stroke-width="3"/>
+            <path d="M17 30q4 7 7 0 4 7 7-1"/><path d="M9 31h3m24 0h3" stroke="var(--yellow)" stroke-width="3"/>
+          </svg>Anime nights</h2>
+          <span class="hand">Just one more episode…</span>
+        </div>
+        <p>Between videos on <a class="bili" href="https://www.bilibili.com/">Bilibili<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a> and a good anime, there goes my evening.</p>
+        <div class="pager reel-controls" hidden>
+          <button type="button" class="prev" aria-label="Previous posters"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span class="positions"><span class="counter visually-hidden" aria-live="polite"></span></span>
+          <button type="button" class="next" aria-label="Next posters"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div class="reel">
+          <div class="posters">
+            <a class="favorite" href="assets/life/anime-kaguya.jpg" data-kind="Series" data-note="Two geniuses. Three little words. A full-scale war.">
+              <img src="assets/life/anime-kaguya.jpg" alt="" width="429" height="600" loading="lazy">
+              <span>Kaguya-sama: Love Is War</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-ubw.jpg" data-kind="Series · ufotable" data-note="One red pendant. Two copies. No spoilers.">
+              <img src="assets/life/anime-ubw.jpg" alt="" width="311" height="450" loading="lazy">
+              <span>Fate/stay night [Unlimited Blade Works]</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-sao.jpg" data-kind="Series" data-note="A hundred floors and no logout button.">
+              <img src="assets/life/anime-sao.jpg" alt="" width="318" height="450" loading="lazy">
+              <span>Sword Art Online</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-lycoris.jpg" data-kind="Series" data-note="Coffee for two at Café LycoReco.">
+              <img src="assets/life/anime-lycoris.jpg" alt="" width="450" height="600" loading="lazy">
+              <span>Lycoris Recoil</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-your-name.jpg" data-kind="Film" data-note="If you could leave one note on your palm, what would it say?">
+              <img src="assets/life/anime-your-name.jpg" alt="" width="422" height="600" loading="lazy">
+              <span>Your Name.</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-weathering.jpg" data-kind="Film" data-note="A little patch of blue over a rainy Tokyo.">
+              <img src="assets/life/anime-weathering.jpg" alt="" width="425" height="600" loading="lazy">
+              <span>Weathering with You</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-suzume.jpg" data-kind="Film" data-note="Two travelers, three chair legs and a very important key.">
+              <img src="assets/life/anime-suzume.jpg" alt="" width="424" height="600" loading="lazy">
+              <span>Suzume</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-bocchi.jpg" data-kind="Series" data-note="A guitar solo from inside a cardboard box.">
+              <img src="assets/life/anime-bocchi.jpg" alt="" width="425" height="600" loading="lazy">
+              <span>Bocchi the Rock!</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-spy-family.jpg" data-kind="Series" data-note="A spy, an assassin and the only kid who knows both secrets.">
+              <img src="assets/life/anime-spy-family.jpg" alt="" width="422" height="600" loading="lazy">
+              <span>SPY × FAMILY</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-frieren.jpg" data-kind="Series" data-note="What does a ten-year journey mean to an elf?">
+              <img src="assets/life/anime-frieren.jpg" alt="" width="425" height="600" loading="lazy">
+              <span>Frieren: Beyond Journey’s End</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-mushoku.jpg" data-kind="Series" data-note="A second chance begins with a book of spells.">
+              <img src="assets/life/anime-mushoku.jpg" alt="" width="424" height="600" loading="lazy">
+              <span>Mushoku Tensei: Jobless Reincarnation</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-elaina.jpg" data-kind="Series" data-note="A broom, a diary and one more town on the horizon.">
+              <img src="assets/life/anime-elaina.jpg" alt="" width="400" height="600" loading="lazy">
+              <span>Wandering Witch: The Journey of Elaina</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-bunny-girl.jpg" data-kind="Series" data-note="How can a whole library miss someone in a bunny suit?">
+              <img src="assets/life/anime-bunny-girl.jpg" alt="" width="424" height="600" loading="lazy">
+              <span>Rascal Does Not Dream of Bunny Girl Senpai</span>
+            </a>
+            <a class="favorite" href="assets/life/anime-chunibyo.jpg" data-kind="Series" data-note="One eye patch and a whole other world.">
+              <img src="assets/life/anime-chunibyo.jpg" alt="" width="400" height="600" loading="lazy">
+              <span>Love, Chunibyo &amp; Other Delusions!</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="return" href="index.html"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg>Academic home</a>
+      <a href="#top">Back to top <svg class="ico" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="album-view" aria-labelledby="photo-name" aria-describedby="photo-number">
+    <div class="photo-top">
+      <span id="photo-name" aria-live="polite"></span>
+      <button class="close" aria-label="Close photo" autofocus><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+    <div class="photo-stage"><img id="enlargement" alt=""></div>
+    <div class="photo-foot">
+      <button class="prev" aria-label="Previous photo"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span id="photo-number" aria-live="polite"></span>
+      <button class="next" aria-label="Next photo"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="contact-sheet" role="group" aria-label="Jump to photo"></div>
+  </dialog>
+  <dialog id="ticket" aria-labelledby="ticket-title" aria-describedby="ticket-note">
+    <div class="photo-top">
+      <span class="hand" id="ticket-kind"></span>
+      <button class="close" aria-label="Close ticket" autofocus><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+    <div class="admission" aria-live="polite" aria-atomic="true">
+      <div class="art">
+        <img alt="">
+        <span class="stamp-mark" aria-hidden="true"><svg class="ico"><use href="#stamp-star"/></svg></span>
+      </div>
+      <div>
+        <h3 id="ticket-title"></h3>
+        <p id="ticket-note"></p>
+      </div>
+    </div>
+    <div class="photo-foot">
+      <button class="prev" aria-label="Previous favorite"><svg class="ico back" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span id="ticket-number"></span>
+      <button class="next" aria-label="Next favorite"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" id="stamp" aria-pressed="false" aria-label="Stamp this ticket">
+        <svg class="ico" aria-hidden="true"><use href="#stamp-star"/></svg><span>Stamp</span>
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>

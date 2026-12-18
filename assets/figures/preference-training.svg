@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 326" width="840" height="326" role="img" aria-labelledby="title desc">
+  <title id="title">MobileRLHF training workflow</title>
+  <desc id="desc">Two Android devices train low-rank adapters with local preference data. The host averages the adapter updates with FedAvg.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M1 1 7 4 1 7" fill="none" stroke="#315da5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <g id="phone" stroke="#243d65" stroke-width="3">
+      <rect x="0" y="0" width="107" height="189" rx="19" fill="#eef5ff"/>
+      <path d="M41 11h25m-27 166h29" stroke-linecap="round"/>
+      <rect x="9" y="24" width="89" height="134" rx="7" fill="#fff" stroke="#d8e3f2" stroke-width="1"/>
+      <path d="M23 40h50m-50 8h34" stroke="#9eb2ce" stroke-linecap="round"/>
+    </g>
+    <g id="yes">
+      <rect width="72" height="23" rx="6" fill="#d4f2e7"/>
+      <path d="m7 11 4 4 7-8m8 4h36" stroke="#177555" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="no">
+      <rect width="72" height="23" rx="6" fill="#ffe4dc"/>
+      <path d="m8 8 7 7m0-7-7 7m18-4h30" stroke="#bf6347" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="adapter">
+      <rect width="64" height="44" rx="7" fill="currentColor" opacity=".18"/>
+      <path d="M11 11h16v22H11zm22 0h20v8H33zm0 14h20v8H33z" fill="currentColor"/>
+    </g>
+  </defs>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#1a3155" font-weight="bold">
+    <g font-size="23">
+      <text x="171" y="34">Private feedback</text>
+      <text x="420" y="34">LoRA updates</text>
+      <text x="684" y="34">Host</text>
+    </g>
+    <g transform="translate(45 62)">
+      <use href="#phone"/>
+      <use href="#yes" x="18" y="61"/>
+      <use href="#no" x="18" y="90"/>
+      <text x="54" y="142" font-size="22" fill="#2056ac">DPO</text>
+    </g>
+    <g transform="translate(190 62)">
+      <use href="#phone"/>
+      <use href="#yes" x="18" y="72"/>
+      <text x="54" y="142" font-size="22" fill="#047963">KTO</text>
+    </g>
+    <g stroke="#315da5" stroke-width="3" marker-end="url(#arrow)" fill="none">
+      <path d="M156 99Q173 99 173 76V63Q173 49 190 49H344Q358 49 358 65V98H380"/>
+      <path d="M303 208H380"/>
+      <path d="M460 98h22q29 0 45 22t41 22h12"/>
+      <path d="M460 208h22q29 0 45-22t41-22h12"/>
+    </g>
+    <use href="#adapter" x="388" y="76" color="#2d6bc9"/>
+    <use href="#adapter" x="388" y="186" color="#159578"/>
+    <rect x="590" y="64" width="188" height="178" rx="20" fill="#f4f7fd" stroke="#bdcfea" stroke-width="2"/>
+    <g transform="translate(684 133)" stroke="#244471" stroke-linejoin="round" stroke-width="3">
+      <path d="m-54 12 54-23 54 23-54 24Z" fill="#7db3ee"/>
+      <path d="m-54-4 54-23 54 23-54 24Z" fill="#a4dbce"/>
+      <path d="m-54-20 54-23 54 23L0 4Z" fill="#ffda7b"/>
+    </g>
+    <text x="684" y="213" font-size="27">FedAvg</text>
+    <g font-size="21" font-weight="normal" fill="#435c7a">
+      <text x="171" y="295">On-device training</text>
+      <text x="420" y="295">Adapter weights</text>
+      <text x="684" y="295">Global adapter</text>
+    </g>
+  </g>
+</svg>
