@@ -98,8 +98,23 @@ header {
   font-size: 16px;
   font-weight: 550;
 }
-.signature { margin-right: auto; color: var(--blue); transform: rotate(-4deg); }
-.signature svg { display: block; width: 113px; }
+.signature {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  min-height: 44px;
+  margin-right: auto;
+  color: var(--blue);
+  border-radius: 24px 6px 6px 24px;
+}
+.signature img {
+  width: 48px;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pen) 15%, transparent);
+}
+.signature svg { display: block; width: 113px; transform: rotate(-4deg); }
 nav { gap: clamp(22px, 2.65vw, 42px); }
 nav a { position: relative; padding: 10px 0; }
 nav a[aria-current] { color: var(--blue); }
@@ -715,6 +730,8 @@ footer .wrap > a { color: var(--body); }
 @keyframes draw { from { stroke-dashoffset: 100; } }
 @media (max-width: 1100px) {
   .wrap { width: 86%; }
+  .bar { width: min(92%, 946px); }
+  nav { gap: 20px; }
   #experience .section-head { flex-direction: column; align-items: start; gap: 3px; }
   .awards li:first-child span { display: none; }
   #internships + ul li:first-child .role span { display: block; }
@@ -728,6 +745,8 @@ footer .wrap > a { color: var(--body); }
 }
 @media (max-width: 925px) {
   :root { --bar: 72px; }
+  .signature { gap: 8px; }
+  .signature img { width: 40px; }
   .signature svg { width: 95px; }
   .bar { font-size: 15px; }
   nav { gap: 14px; }
@@ -760,6 +779,7 @@ footer .wrap > a { color: var(--body); }
   .schematic { padding: 4%; gap: 4px; }
 }
 @media (max-width: 800px) {
+  .bar { width: 86%; }
   .interactive #menu { display: flex; }
   .interactive nav {
     display: none;
@@ -795,6 +815,7 @@ footer .wrap > a { color: var(--body); }
 @media (max-width: 680px) {
   :root { --bar: 64px; }
   .wrap { width: 88%; }
+  .signature img { width: 36px; }
   .signature svg { width: 88px; }
   .intro {
     display: flex;

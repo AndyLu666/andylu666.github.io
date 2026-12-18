@@ -20,8 +20,10 @@
       if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch { /* The light theme also works without storage. */ }
   </script>
-  <link rel="icon" href="assets/plane.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/avatar-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/avatar-48.png">
+  <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="assets/avatar-180.png">
+  <link rel="stylesheet" href="styles.css?v=avatar-1">
   <script defer src="site.js"></script>
 </head>
 <body id="about">
@@ -65,6 +67,7 @@
   <header>
     <div class="wrap bar">
       <a href="#about" aria-label="Yiyi Lu, home" class="signature">
+        <img src="assets/avatar-180.png" alt="" width="48" height="48">
         <svg viewBox="0 0 157 62" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" aria-hidden="true">
           <path d="M4 22C5 13 14 4 15 10c.7 5-9 25-1 22C22 29 38 2 35 10 30 25 11 59 8 54 4 49 33 27 43 22 34 43 51 29 55 21c-9 21 3 13 13-1-6 12-20 40-25 35-4-6 21-24 34-33-7 12-2 14 8 6M46 14l2-3m33 3 2-3M91 35c10-7 37-36 27-31-8 4-24 41-20 36 12-10 23-17 33-21-17 22 1 12 10 0-6 12-1 12 9 4"/>
           <path d="M63 48c23-7 63-12 84-12" stroke-width="2.2"/>
